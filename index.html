@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sana Robahat — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1112);--ink:light-dark(#121417,#eef0ef);--mut:light-dark(#5d6466,#9aa3a5);--line:light-dark(#e4e7e6,#272b2d);--ac:light-dark(#1c7c80,#4fb7bb)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:16px/1.6 Geist,system-ui,sans-serif;padding:24px}
+main{width:min(400px,100%)}
+h1{font-size:34px;line-height:1.1;letter-spacing:-.02em;margin:0 0 6px;font-weight:600}
+p{margin:0 0 28px;color:var(--mut)}
+label{display:block;font-size:14px;color:var(--mut);margin-bottom:6px}
+input{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:transparent;color:var(--ink)}
+input:focus{outline:2px solid var(--ac);outline-offset:1px}
+button{margin-top:14px;width:100%;min-height:48px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font:inherit;font-weight:500;cursor:pointer}
+button[disabled]{opacity:.6}
+#err{min-height:22px;margin-top:10px;font-size:14px;color:#c0392b}
+small{display:block;margin-top:28px;color:var(--mut);font-size:14px}
+small a{color:var(--ac)}
+</style>
+</head>
+<body>
+<main>
+<h1>Sana Robahat</h1>
+<p>Senior Product Designer · FinTech, Banking &amp; Enterprise</p>
+<form id="f">
+<label for="pw">This portfolio is private. Enter the password you received.</label>
+<input id="pw" type="password" autocomplete="current-password" required autofocus>
+<button id="b" type="submit">View portfolio</button>
+<div id="err" role="alert"></div>
+</form>
+<small>Need access? <a href="mailto:sana.robahat73@gmail.com">sana.robahat73@gmail.com</a></small>
+</main>
+<script>
+{
+const C={"salt": "kXHoSJWc7oAYJc7HpWF4XQ==", "iter": 250000, "files": {"index.html": ["b0b3cc0e4dd6c2080.bin"], "Sana_Robahat_CV.pdf": ["fa29d4b0da4e17470.bin"], "img/algorithm.jpg": ["2755c7a4d93d42e50.bin"], "img/c-card.jpg": ["10a593b870302e420.bin"], "img/c-dina.jpg": ["4d9699f96f77f8ef0.bin"], "img/c-fannapa.jpg": ["45256adb1eb65b7c0.bin"], "img/c-mellat.jpg": ["103b037f031762ad0.bin"], "img/c-persis.jpg": ["44f0b200baed47580.bin"], "img/c-qolleh.jpg": ["66dc009c6f85b1230.bin"], "img/c-super.jpg": ["dfcaddc0feda63550.bin"], "img/c-trader.jpg": ["0c642d080d9091c00.bin"], "img/cover-card.jpg": ["a3d55647e084c6fe0.bin"], "img/cover-dina.jpg": ["9948f8ad60423bc40.bin"], "img/cover-super.jpg": ["369a73e51a5f90180.bin"], "img/cover-trader.jpg": ["0024dc451633ec720.bin"], "img/f-card-0.jpg": ["dccf0cb2fdaaf0930.bin"], "img/f-card-1.jpg": ["1e38ad279055b2a50.bin"], "img/f-card-2.jpg": ["206634d4e52d0c930.bin"], "img/f-card-3.jpg": ["6e61a7cd951d106f0.bin"], "img/f-card-4.jpg": ["cf9fa77d920a26070.bin"], "img/f-damavand-0.jpg": ["76151502c2513b010.bin"], "img/f-damavand-1.jpg": ["d85186093326e8250.bin"], "img/f-dina-1.jpg": ["c1f44d6a17bef8da0.bin"], "img/f-dina-2.jpg": ["aaa4abc93cf410960.bin"], "img/f-dina-3.jpg": ["2941b88a047705140.bin"], "img/f-dina-4.jpg": ["46e820c1a844497a0.bin"], "img/f-dina-5.jpg": ["f59ad376a76f634a0.bin"], "img/f-dina-6.jpg": ["2eac954203cfc6a70.bin"], "img/f-dina-7.jpg": ["efa2b83ac551aa8e0.bin"], "img/f-mellat-1.jpg": ["c38dcd40765afe2f0.bin"], "img/f-mellat-2.jpg": ["034645a7fd49f2130.bin"], "img/f-mellat-3.jpg": ["092f8f57cdb1e47d0.bin"], "img/f-mellat-flow.jpg": ["4a97ad409448f9860.bin"], "img/f-persis-dash-1.jpg": ["ed9e9419ebfe4e510.bin"], "img/f-persis-dash-2.jpg": ["0f4d3941a584eafe0.bin"], "img/f-persis-flow.jpg": ["c7d373d25adb02520.bin"], "img/f-persis-score.jpg": ["f694308145fc82b60.bin"], "img/f-super-1.jpg": ["5732953bcfc4d3ae0.bin"], "img/f-super-2.jpg": ["403fb0f40cbd94910.bin"], "img/f-super-3.jpg": ["47ca5efe34f68b6c0.bin"], "img/f-superapp-ia.jpg": ["554f441a21e670e70.bin"], "img/f-trader-1.jpg": ["72ebc5c9e3450e370.bin"], "img/f-trader-2.jpg": ["64de549b96b8b6580.bin"], "img/f-trader-3.jpg": ["3b2e906ed8fefede0.bin"], "img/f-trader-4.jpg": ["d7fbf9f21f3263da0.bin"], "img/f-trader-5.jpg": ["3bf25d4bb263a4540.bin"], "img/f-trader-6.jpg": ["95ca8b88d5d250e50.bin"], "img/fannapa-site-2.jpg": ["fd6f3ea7fa11ab4f0.bin"], "img/fannapa-site.jpg": ["bfcb2605ffdda2a30.bin"], "img/fsite-g0.jpg": ["642c3dfd0732e5d70.bin"], "img/fsite-g1.jpg": ["d89c76fb41c879ae0.bin"], "img/fsite-g2.jpg": ["aad934f70d7f28910.bin"], "img/fsite-g3.jpg": ["815dd696c9c7c6710.bin"], "img/fsite-g5.jpg": ["1bcb173e7cba4d190.bin"], "img/fsite-g6.jpg": ["429d00a4695cfc2c0.bin"], "img/h-card-home.jpg": ["19fe42ab30b848fe0.bin"], "img/h-card-intro.jpg": ["ef576768c0210f390.bin"], "img/h-card-notif.jpg": ["e36a4f7670a5ce5b0.bin"], "img/h-card-settings.jpg": ["1239dc75be8174970.bin"], "img/h-card-statement.jpg": ["766b3f8e646b78d60.bin"], "img/h-card-success.jpg": ["beaa501593cc23750.bin"], "img/h-card-topup.jpg": ["65980342b5a3db2f0.bin"], "img/h-damavand-dash.jpg": ["2392a8d8ff5cdd9a0.bin"], "img/h-damavand-fund.jpg": ["56166f3baf84a62f0.bin"], "img/h-damavand-m1.jpg": ["d1ee67fcf81744530.bin"], "img/h-damavand-m2.jpg": ["a4f715945467e30c0.bin"], "img/h-damavand-m3.jpg": ["62114b1f66c29fa70.bin"], "img/h-damavand-qirat.jpg": ["442543d9a6df5eaa0.bin"], "img/h-damavand-risk.jpg": ["4375bffb01bcfd310.bin"], "img/h-dina-auto.jpg": ["14ba528357106a930.bin"], "img/h-dina-bonds.jpg": ["c0fe5fe77e7faf9d0.bin"], "img/h-dina-card.jpg": ["c0686b10c09986b00.bin"], "img/h-dina-cardwhy.jpg": ["8a1c58ef3fe6d4930.bin"], "img/h-dina-fund.jpg": ["694fb32a96e288f80.bin"], "img/h-dina-home.jpg": ["c49c2b0edf8c6f5d0.bin"], "img/h-dina-raise.jpg": ["5080e093799ac37a0.bin"], "img/h-mellat-barat.jpg": ["9c14b5db09d27b230.bin"], "img/h-mellat-landing-2.jpg": ["f120a50daeb264180.bin"], "img/h-mellat-landing.jpg": ["faf5c6af582ec9180.bin"], "img/h-mellat-services.jpg": ["97e60ef1f4372c5c0.bin"], "img/h-persis-credit.jpg": ["cb5b01f3ced7f5040.bin"], "img/h-persis-groups.jpg": ["24bcf841530b5d0a0.bin"], "img/h-persis-map.jpg": ["3b003699c36c49cc0.bin"], "img/h-persis-price.jpg": ["6af05be4e34749c30.bin"], "img/h-persis-product.jpg": ["7fde7bb43ed869c20.bin"], "img/h-persis-roles.jpg": ["29cede4a2a6132ce0.bin"], "img/h-persis-team.jpg": ["42c202a447b01c4d0.bin"], "img/h-super-club.jpg": ["f64cdd69f98e5c4e0.bin"], "img/h-super-home.jpg": ["5b886d2f0b2f9fc40.bin"], "img/h-super-ia.jpg": ["66419fdb0b0d6bfe0.bin"], "img/h-super-invest.jpg": ["c569e3685ee9962c0.bin"], "img/h-super-pay.jpg": ["76f5c59d11c117970.bin"], "img/h-super-payerror.jpg": ["415045367318a0130.bin"], "img/h-super-paysuccess.jpg": ["084e8966274b732f0.bin"], "img/h-super-plus.jpg": ["0151b2f637fa78230.bin"], "img/h-super-trade.jpg": ["76aaa34f1bc7ee780.bin"], "img/h-trader-3d.jpg": ["6cc822c95c2d3c2c0.bin"], "img/h-trader-book.jpg": ["afb3f9311613db7a0.bin"], "img/h-trader-deposit.jpg": ["3a11d5b4bed5110e0.bin"], "img/h-trader-menu.jpg": ["29b71c5ceab1eca20.bin"], "img/h-trader-order.jpg": ["4aa185c4c20a08620.bin"], "img/h-trader-orders-empty.jpg": ["57368e76b12f8f9e0.bin"], "img/h-trader-orders.jpg": ["fd849cd2542b64770.bin"], "img/h-trader-pie.jpg": ["a476aa59f94b25190.bin"], "img/h-trader-pie2.jpg": ["1bbeb0b78667e19b0.bin"], "img/h-trader-portfolio.jpg": ["8a669946b530a04b0.bin"], "img/h-trader-success.jpg": ["40d08a5b8bde7d6c0.bin"], "img/h-trader-watch.jpg": ["8f2e01888fd370d80.bin"], "img/h-trader-withdraw.jpg": ["f000af36be4ade570.bin"], "img/karamad-crowd.jpg": ["c441e443b19274d10.bin"], "img/karamad-panel-2.jpg": ["dcfc59399a69cb3b0.bin"], "img/karamad-panel.jpg": ["426ae174b684ef2d0.bin"], "img/kpanel-g0.jpg": ["e1358ae6f70a59ee0.bin"], "img/kpanel-g1.jpg": ["6a41405e71c95ff10.bin"], "img/pds-g0.jpg": ["d145c866c63ae3ca0.bin"], "img/pds-g1.jpg": ["854e0ab1bb2e16ac0.bin"], "img/pds-g2.jpg": ["3257eac8e90f8fea0.bin"], "img/pds-g3.jpg": ["f0adb4728e9f51950.bin"], "img/persis-ds-2.jpg": ["c5dbfd6a00afe2980.bin"], "img/persis-ds.jpg": ["0520a41667c2f8170.bin"], "img/persis-sales.jpg": ["05b3474ff5b291a90.bin"], "img/qolleh-2.jpg": ["c46925109aaa8de50.bin"], "img/qolleh-g0.jpg": ["8c32dc287fa8a6e60.bin"], "img/qolleh-g1.jpg": ["4977810753ead56a0.bin"], "img/qolleh-g2.jpg": ["486d1c8ddc0786bf0.bin"], "img/qolleh-g3.jpg": ["0baaebc847528d7e0.bin"], "img/qolleh-g4.jpg": ["18784fac0c619d380.bin"], "img/qolleh-g6.jpg": ["62bb033065a80f650.bin"], "img/qolleh.jpg": ["67f1361145f537e40.bin"], "proto/algorithm.html": ["53a156638660e7010.bin"], "proto/fannapa.html": ["e02f73ecf3017e120.bin"], "proto/karamad-crowd.html": ["eb86efbbe5abb2d30.bin", "eb86efbbe5abb2d31.bin", "eb86efbbe5abb2d32.bin"], "proto/karamad-panel.html": ["142aa283bf7cca7b0.bin"], "proto/persis-ds.html": ["aca029a7b1bf09570.bin"], "proto/persis-sales.html": ["ec94d28384bc5d7f0.bin"], "proto/qolleh.html": ["718b6dcccee03cc70.bin", "718b6dcccee03cc71.bin"]}};
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function load(keyRaw){
+ const key=await crypto.subtle.importKey('raw',keyRaw,'AES-GCM',false,['decrypt']);
+ const bufs=await Promise.all(C.files['index.html'].map(n=>fetch(n).then(r=>r.arrayBuffer())));
+ const all=new Uint8Array(bufs.reduce((a,b)=>a+b.byteLength,0));let o=0;bufs.forEach(b=>{all.set(new Uint8Array(b),o);o+=b.byteLength});
+ const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:all.slice(0,12)},key,all.slice(12));
+ return new TextDecoder().decode(pt);
+}
+function show(html){document.open();document.write(html);document.close();setTimeout(()=>window.dispatchEvent(new HashChangeEvent('hashchange')),50)}
+async function derive(pw){
+ const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveBits']);
+ return new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',salt:b64(C.salt),iterations:C.iter,hash:'SHA-256'},base,256));
+}
+const saved=(()=>{try{return sessionStorage.getItem('pf_k')}catch(e){return null}})();
+if(saved){load(b64(saved)).then(show).catch(()=>{try{sessionStorage.clear()}catch(e){}})}
+document.getElementById('f').addEventListener('submit',async e=>{
+ e.preventDefault();const btn=document.getElementById('b'),err=document.getElementById('err');
+ btn.disabled=true;btn.textContent='Opening…';err.textContent='';
+ try{
+  const raw=await derive(document.getElementById('pw').value);
+  const html=await load(raw);
+  try{sessionStorage.setItem('pf_k',btoa(String.fromCharCode(...raw)));sessionStorage.setItem('pf_m',JSON.stringify(C.files))}catch(e){}
+  show(html);
+ }catch(x){err.textContent='That password didn’t work. Please try again.';btn.disabled=false;btn.textContent='View portfolio'}
+});
+}
+</script>
+</body>
+</html>
